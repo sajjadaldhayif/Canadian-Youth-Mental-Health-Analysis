@@ -1,0 +1,64 @@
+---
+title: "Canadian Youth Mental Health: 2024–2025"
+subtitle: "A descriptive analysis of Statistics Canada Table 13-10-0948-01"
+author: "Portfolio Project"
+date: "`r format(Sys.Date(), '%B %Y')`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    theme: readable
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+library(readr)
+library(dplyr)
+clean <- read_csv("../data/processed/mental_health_2024_2025.csv", show_col_types = FALSE)
+national <- read_csv("../data/processed/national_change_summary.csv", show_col_types = FALSE)
+```
+
+# Executive summary
+
+Among youth aged 12–17 in Canada excluding the territories, four comparable national indicators changed modestly between 2024 and 2025. Excellent or very good perceived mental health rose from 62.0% to 62.7%, fair or poor perceived mental health fell from 14.3% to 12.7%, life satisfaction rose from 89.3% to 90.0%, and high life stress fell from 18.4% to 17.1%.
+
+Statistics Canada's supplied significance variable classifies the reduction in fair or poor perceived mental health as significantly lower than the previous reference period. It classifies the other three national changes as not statistically significant. These are population estimates from a survey—not clinical diagnoses or counts of service need.
+
+```{r national-table}
+knitr::kable(national[, c("indicator_short", "estimate_2024", "estimate_2025", "change_pp", "significance_2025")],
+             digits = 1, col.names = c("Indicator", "2024 (%)", "2025 (%)", "Change (pp)", "Statistics Canada test"))
+```
+
+![National comparison](../figures/01_national_comparison.png)
+
+# Sex comparison
+
+The sex-disaggregated estimates show meaningful differences in several indicators. The chart retains 95% confidence intervals so readers can see survey uncertainty. The table reports sex, not gender identity, and the both-sexes estimate can include respondents whose sex was not stated.
+
+![Comparison by sex](../figures/02_sex_comparison_2025.png)
+
+# Geography
+
+Provincial estimates are useful for describing variation, but rankings should not be over-interpreted. Confidence intervals can be wide, particularly in smaller provinces, and suppressed or unavailable estimates are retained as missing rather than imputed.
+
+![Provincial fair or poor mental health](../figures/03_provincial_fair_poor_2025.png)
+
+![Provincial changes](../figures/04_provincial_change_heatmap.png)
+
+# Method
+
+The pipeline reads the complete official CSV, checks dimensions and uniqueness, selects 2024 and 2025 youth-reported mental-health and well-being indicators, reshapes percentage estimates with their bootstrap 95% confidence intervals, and joins Statistics Canada's supplied significance result for change from the previous reference period. No missing or suppressed estimate is imputed.
+
+# Limitations
+
+- Results cover youth aged 12–17 living in the ten provinces and exclude the territories, youth living on First Nations reserves and other Indigenous settlements, some youth in foster care, and institutionalized youth.
+- Measures are self-reported and do not establish a diagnosis or cause.
+- The table has only male/female sex categories; it cannot describe gender-diverse youth.
+- Estimates are rounded to one decimal place. Simple differences can therefore contain rounding error.
+- Provincial comparisons are descriptive. Overlapping confidence intervals are not a formal test of differences between provinces.
+- The 2025 "Feels alone, often" estimate is absent, so it is not used in the year-over-year charts.
+- Survey reference populations and collection details should be reviewed before extending the analysis to 2019 or 2023.
+
+# Reproducibility
+
+Run `Rscript run_analysis.R` from the project root. The script regenerates processed data, four charts, and this report from the raw Statistics Canada files.
