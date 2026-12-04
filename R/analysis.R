@@ -88,8 +88,11 @@ clean <- est |>
 stopifnot(nrow(raw) == 16434L)
 stopifnot(setequal(sort(unique(raw$year)), c(2019, 2023, 2024, 2025)))
 stopifnot(n_distinct(raw$geography) == 11L)
-stopifnot(all(clean$ci_low[clean$available] <= clean$estimate[clean$available], na.rm = TRUE))
-stopifnot(all(clean$ci_high[clean$available] >= clean$estimate[clean$available], na.rm = TRUE))
+published <- clean[clean$available, ]
+stopifnot(!anyNA(published[c("estimate", "ci_low", "ci_high")]))
+stopifnot(all(published$ci_low >= 0 & published$ci_low <= published$estimate))
+stopifnot(all(published$ci_high <= 100 & published$ci_high >= published$estimate))
+stopifnot(all(!clean$available[clean$status %in% c("x", "F")]))
 stopifnot(!anyDuplicated(clean[c("year", "geography", "sex", "indicator")]))
 
 write_csv(clean, "data/processed/mental_health_2024_2025.csv", na = "")

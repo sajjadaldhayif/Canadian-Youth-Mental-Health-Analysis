@@ -1,17 +1,30 @@
 # Canadian Youth Mental Health Analysis
 
-A reproducible R/ggplot2 portfolio project comparing youth-reported mental health and well-being indicators in 2024 and 2025 across Canada, by sex, and by province.
+A reproducible R and ggplot2 analysis of self-reported mental health among youth aged 12–17. It compares 2024 and 2025 estimates for Canada excluding the territories, with breakdowns by province and sex.
+
+**Fair or poor self-rated mental health fell from 14.3% to 12.7%.** Statistics Canada identified the 1.6 percentage-point decline as statistically significant.
+
+![Four national mental health indicators with 95% confidence intervals for 2024 and 2025](figures/01_national_comparison.png)
+
+[Analysis report source](report/analysis_report.Rmd) · [Data dictionary](data_dictionary.md) · [Validation checks](#data-validation)
 
 ## Key findings
 
-- At the national level, fair or poor perceived mental health declined from 14.3% in 2024 to 12.7% in 2025. Statistics Canada's supplied comparison marks this change as significantly lower.
 - Excellent or very good mental health increased by 0.7 percentage points, life satisfaction increased by 0.7 points, and high life stress decreased by 1.3 points; Statistics Canada's supplied tests do not classify these changes as statistically significant.
 - Sex and provincial estimates vary, but uncertainty matters. The charts retain bootstrap 95% confidence intervals and the analysis does not turn small numerical differences into causal claims.
 - "Feels alone, often" has no 2025 estimate in the table, so it is documented but excluded from 2024–2025 comparison charts.
 
-## Preview
+## Data validation
 
-![National comparison](figures/01_national_comparison.png)
+- Check that the source snapshot contains the expected years, geographies, and row count.
+- Require one record per year, geography, sex, and indicator. Join estimate and interval rows using those keys.
+- Require published estimates to have both confidence limits, with the estimate between them and all three values on the 0–100 scale.
+- Preserve the source status flags and leave suppressed estimates blank. The 2025 loneliness indicator is absent from the source, so it has no year-over-year comparison.
+- Use the published national estimate directly. Provincial percentages have different population bases and cannot be averaged to reproduce it.
+
+## Power BI setup
+
+The [analysis-ready CSV](data/processed/mental_health_2024_2025.csv) has one row per year, geography, sex, and indicator. See the [report setup](report/power_bi_setup.md) for the import, slicers, and checks.
 
 ## Project structure
 
