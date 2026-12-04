@@ -1,0 +1,298 @@
+year,geography,sex,indicator,indicator_short,estimate,ci_low,ci_high,status,vector,significance_code,significance_status,significance,available
+2024,Alberta,Both sexes,"Feels alone, often",Often feels alone,8,6,10.7,,v1663708997,,,,TRUE
+2024,Alberta,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,60.7,56.4,64.9,,v1663708973,,,,TRUE
+2024,Alberta,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,15.1,12.3,18.5,,v1663708979,,,,TRUE
+2024,Alberta,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,89.6,86.8,91.9,,v1663708985,,,,TRUE
+2024,Alberta,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,15.8,12.9,19.2,,v1663708991,,,,TRUE
+2024,Alberta,Females,"Feels alone, often",Often feels alone,10.6,7.4,14.9,,v1663709261,,,,TRUE
+2024,Alberta,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,50.6,44.3,56.8,,v1663709237,,,,TRUE
+2024,Alberta,Females,"Perceived mental health, fair or poor",Fair/poor mental health,21.6,16.9,27.1,,v1663709243,,,,TRUE
+2024,Alberta,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,85.7,81,89.4,,v1663709249,,,,TRUE
+2024,Alberta,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,20.1,15.7,25.4,,v1663709255,,,,TRUE
+2024,Alberta,Males,"Feels alone, often",Often feels alone,5.4,3.3,8.9,,v1663709129,,,,TRUE
+2024,Alberta,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,70.7,65,75.8,,v1663709105,,,,TRUE
+2024,Alberta,Males,"Perceived mental health, fair or poor",Fair/poor mental health,8.7,5.9,12.7,,v1663709111,,,,TRUE
+2024,Alberta,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,93.6,89.9,95.9,,v1663709117,,,,TRUE
+2024,Alberta,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,11.5,8.3,15.9,,v1663709123,,,,TRUE
+2024,British Columbia,Both sexes,"Feels alone, often",Often feels alone,10.4,7.8,13.6,,v1663709393,,,,TRUE
+2024,British Columbia,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,55.5,50.7,60.3,,v1663709369,,,,TRUE
+2024,British Columbia,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,20.1,16.5,24.1,,v1663709375,,,,TRUE
+2024,British Columbia,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,85.7,82.1,88.7,,v1663709381,,,,TRUE
+2024,British Columbia,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,22.2,18.4,26.6,,v1663709387,,,,TRUE
+2024,British Columbia,Females,"Feels alone, often",Often feels alone,12.6,8.7,17.9,,v1663709657,,,,TRUE
+2024,British Columbia,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,50.7,43.9,57.4,,v1663709633,,,,TRUE
+2024,British Columbia,Females,"Perceived mental health, fair or poor",Fair/poor mental health,22.9,17.7,29.2,,v1663709639,,,,TRUE
+2024,British Columbia,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,84.4,78.6,88.8,,v1663709645,,,,TRUE
+2024,British Columbia,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,29,23,35.8,,v1663709651,,,,TRUE
+2024,British Columbia,Males,"Feels alone, often",Often feels alone,8.2,5.3,12.4,,v1663709525,,,,TRUE
+2024,British Columbia,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,60.2,53.8,66.4,,v1663709501,,,,TRUE
+2024,British Columbia,Males,"Perceived mental health, fair or poor",Fair/poor mental health,17.3,12.8,22.9,,v1663709507,,,,TRUE
+2024,British Columbia,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,87,82.1,90.7,,v1663709513,,,,TRUE
+2024,British Columbia,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,15.7,11.6,20.9,,v1663709519,,,,TRUE
+2024,Canada (excluding territories),Both sexes,"Feels alone, often",Often feels alone,9.4,8.5,10.5,,v1663705433,,,,TRUE
+2024,Canada (excluding territories),Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,62,60.3,63.7,,v1663705409,,,,TRUE
+2024,Canada (excluding territories),Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,14.3,13.2,15.6,,v1663705415,,,,TRUE
+2024,Canada (excluding territories),Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,89.3,88.2,90.4,,v1663705421,,,,TRUE
+2024,Canada (excluding territories),Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,18.4,17.1,19.8,,v1663705427,,,,TRUE
+2024,Canada (excluding territories),Females,"Feels alone, often",Often feels alone,12.1,10.6,13.8,,v1663705697,,,,TRUE
+2024,Canada (excluding territories),Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,52.7,50.3,55.2,,v1663705673,,,,TRUE
+2024,Canada (excluding territories),Females,"Perceived mental health, fair or poor",Fair/poor mental health,19.3,17.5,21.2,,v1663705679,,,,TRUE
+2024,Canada (excluding territories),Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,86.8,85,88.4,,v1663705685,,,,TRUE
+2024,Canada (excluding territories),Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,23.5,21.5,25.6,,v1663705691,,,,TRUE
+2024,Canada (excluding territories),Males,"Feels alone, often",Often feels alone,6.8,5.7,8.2,,v1663705565,,,,TRUE
+2024,Canada (excluding territories),Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,71,68.8,73.2,,v1663705541,,,,TRUE
+2024,Canada (excluding territories),Males,"Perceived mental health, fair or poor",Fair/poor mental health,9.5,8.2,11,,v1663705547,,,,TRUE
+2024,Canada (excluding territories),Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,91.8,90.4,93,,v1663705553,,,,TRUE
+2024,Canada (excluding territories),Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,13.5,11.9,15.2,,v1663705559,,,,TRUE
+2024,Manitoba,Both sexes,"Feels alone, often",Often feels alone,8.1,5.4,12,,v1663708205,,,,TRUE
+2024,Manitoba,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,63.2,57.3,68.8,,v1663708181,,,,TRUE
+2024,Manitoba,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,14.1,10.5,18.6,,v1663708187,,,,TRUE
+2024,Manitoba,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,90.4,86.4,93.3,,v1663708193,,,,TRUE
+2024,Manitoba,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,19.2,15,24.2,,v1663708199,,,,TRUE
+2024,Manitoba,Females,"Feels alone, often",Often feels alone,11.6,7.2,18.1,,v1663708469,,,,TRUE
+2024,Manitoba,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,53.4,45.2,61.3,,v1663708445,,,,TRUE
+2024,Manitoba,Females,"Perceived mental health, fair or poor",Fair/poor mental health,19.7,14,26.9,,v1663708451,,,,TRUE
+2024,Manitoba,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,87.4,80.6,92,,v1663708457,,,,TRUE
+2024,Manitoba,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,21.1,15.3,28.4,,v1663708463,,,,TRUE
+2024,Manitoba,Males,"Feels alone, often",Often feels alone,,,,x,v1663708337,,,,FALSE
+2024,Manitoba,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,72.3,63.6,79.6,,v1663708313,,,,TRUE
+2024,Manitoba,Males,"Perceived mental health, fair or poor",Fair/poor mental health,9,5.2,15.2,,v1663708319,,,,TRUE
+2024,Manitoba,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,93.2,87.5,96.4,,v1663708325,,,,TRUE
+2024,Manitoba,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,17.4,11.6,25.2,,v1663708331,,,,TRUE
+2024,New Brunswick,Both sexes,"Feels alone, often",Often feels alone,10.1,7.1,14.3,,v1663707017,,,,TRUE
+2024,New Brunswick,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,57.3,51.3,63,,v1663706993,,,,TRUE
+2024,New Brunswick,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,16.9,12.9,21.9,,v1663706999,,,,TRUE
+2024,New Brunswick,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,87.8,83.3,91.1,,v1663707005,,,,TRUE
+2024,New Brunswick,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,16.4,12.4,21.2,,v1663707011,,,,TRUE
+2024,New Brunswick,Females,"Feels alone, often",Often feels alone,17,11.4,24.5,,v1663707281,,,,TRUE
+2024,New Brunswick,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,46.3,37.9,54.9,,v1663707257,,,,TRUE
+2024,New Brunswick,Females,"Perceived mental health, fair or poor",Fair/poor mental health,29.4,22,38,,v1663707263,,,,TRUE
+2024,New Brunswick,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,79.2,71.5,85.3,,v1663707269,,,,TRUE
+2024,New Brunswick,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,23.5,17.1,31.5,,v1663707275,,,,TRUE
+2024,New Brunswick,Males,"Feels alone, often",Often feels alone,,,,x,v1663707149,,,,FALSE
+2024,New Brunswick,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,68.1,59.8,75.4,,v1663707125,,,,TRUE
+2024,New Brunswick,Males,"Perceived mental health, fair or poor",Fair/poor mental health,,,,x,v1663707131,,,,FALSE
+2024,New Brunswick,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,96.2,91.6,98.3,,v1663707137,,,,TRUE
+2024,New Brunswick,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,9.3,5.5,15.2,,v1663707143,,,,TRUE
+2024,Newfoundland and Labrador,Both sexes,"Feels alone, often",Often feels alone,11.1,7.8,15.7,,v1663705829,,,,TRUE
+2024,Newfoundland and Labrador,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,58.4,52.1,64.4,,v1663705805,,,,TRUE
+2024,Newfoundland and Labrador,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,17.4,13.1,22.7,,v1663705811,,,,TRUE
+2024,Newfoundland and Labrador,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,88.2,83.6,91.7,,v1663705817,,,,TRUE
+2024,Newfoundland and Labrador,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,16.9,12.7,22.1,,v1663705823,,,,TRUE
+2024,Newfoundland and Labrador,Females,"Feels alone, often",Often feels alone,17.9,12.2,25.4,,v1663706093,,,,TRUE
+2024,Newfoundland and Labrador,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,43.6,35.2,52.3,,v1663706069,,,,TRUE
+2024,Newfoundland and Labrador,Females,"Perceived mental health, fair or poor",Fair/poor mental health,28,20.9,36.4,,v1663706075,,,,TRUE
+2024,Newfoundland and Labrador,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,84.2,76.9,89.6,,v1663706081,,,,TRUE
+2024,Newfoundland and Labrador,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,25.2,18.4,33.4,,v1663706087,,,,TRUE
+2024,Newfoundland and Labrador,Males,"Feels alone, often",Often feels alone,,,,x,v1663705961,,,,FALSE
+2024,Newfoundland and Labrador,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,73.1,64.2,80.5,,v1663705937,,,,TRUE
+2024,Newfoundland and Labrador,Males,"Perceived mental health, fair or poor",Fair/poor mental health,,,,x,v1663705943,,,,FALSE
+2024,Newfoundland and Labrador,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,92.3,85.9,95.9,,v1663705949,,,,TRUE
+2024,Newfoundland and Labrador,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,8.6,4.7,15.2,,v1663705955,,,,TRUE
+2024,Nova Scotia,Both sexes,"Feels alone, often",Often feels alone,7.1,4.5,11.2,,v1663706621,,,,TRUE
+2024,Nova Scotia,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,55.5,49.1,61.7,,v1663706597,,,,TRUE
+2024,Nova Scotia,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,13.7,10,18.5,,v1663706603,,,,TRUE
+2024,Nova Scotia,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,88.7,84.1,92.1,,v1663706609,,,,TRUE
+2024,Nova Scotia,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,18.5,14.3,23.6,,v1663706615,,,,TRUE
+2024,Nova Scotia,Females,"Feels alone, often",Often feels alone,8,4.4,14.3,,v1663706885,,,,TRUE
+2024,Nova Scotia,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,47.7,39.1,56.4,,v1663706861,,,,TRUE
+2024,Nova Scotia,Females,"Perceived mental health, fair or poor",Fair/poor mental health,18.9,13.1,26.3,,v1663706867,,,,TRUE
+2024,Nova Scotia,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,85,78,90.1,,v1663706873,,,,TRUE
+2024,Nova Scotia,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,23.2,16.9,31.1,,v1663706879,,,,TRUE
+2024,Nova Scotia,Males,"Feels alone, often",Often feels alone,,,,x,v1663706753,,,,FALSE
+2024,Nova Scotia,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,63.5,54.6,71.6,,v1663706729,,,,TRUE
+2024,Nova Scotia,Males,"Perceived mental health, fair or poor",Fair/poor mental health,8.4,4.7,14.6,,v1663706735,,,,TRUE
+2024,Nova Scotia,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,92.5,86.5,95.9,,v1663706741,,,,TRUE
+2024,Nova Scotia,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,13.7,8.9,20.6,,v1663706747,,,,TRUE
+2024,Ontario,Both sexes,"Feels alone, often",Often feels alone,9.2,7.5,11.1,,v1663707809,,,,TRUE
+2024,Ontario,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,63.1,60.3,65.8,,v1663707785,,,,TRUE
+2024,Ontario,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,13.6,11.7,15.7,,v1663707791,,,,TRUE
+2024,Ontario,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,90.1,88.2,91.7,,v1663707797,,,,TRUE
+2024,Ontario,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,18.3,16.2,20.6,,v1663707803,,,,TRUE
+2024,Ontario,Females,"Feels alone, often",Often feels alone,9.9,7.6,12.8,,v1663708073,,,,TRUE
+2024,Ontario,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,54.7,50.6,58.8,,v1663708049,,,,TRUE
+2024,Ontario,Females,"Perceived mental health, fair or poor",Fair/poor mental health,17.5,14.6,20.8,,v1663708055,,,,TRUE
+2024,Ontario,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,89,86,91.4,,v1663708061,,,,TRUE
+2024,Ontario,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,21.9,18.8,25.4,,v1663708067,,,,TRUE
+2024,Ontario,Males,"Feels alone, often",Often feels alone,8.4,6.3,11.2,,v1663707941,,,,TRUE
+2024,Ontario,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,71.2,67.5,74.7,,v1663707917,,,,TRUE
+2024,Ontario,Males,"Perceived mental health, fair or poor",Fair/poor mental health,9.8,7.6,12.4,,v1663707923,,,,TRUE
+2024,Ontario,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,91.2,88.7,93.2,,v1663707929,,,,TRUE
+2024,Ontario,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,14.8,12.2,17.9,,v1663707935,,,,TRUE
+2024,Prince Edward Island,Both sexes,"Feels alone, often",Often feels alone,8,5.2,12.2,,v1663706225,,,,TRUE
+2024,Prince Edward Island,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,56.7,50.3,62.9,,v1663706201,,,,TRUE
+2024,Prince Edward Island,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,13.7,9.8,18.7,,v1663706207,,,,TRUE
+2024,Prince Edward Island,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,91.8,87.5,94.8,,v1663706213,,,,TRUE
+2024,Prince Edward Island,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,14.6,10.7,19.8,,v1663706219,,,,TRUE
+2024,Prince Edward Island,Females,"Feels alone, often",Often feels alone,12.3,7.8,18.9,,v1663706489,,,,TRUE
+2024,Prince Edward Island,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,44.8,36.7,53.1,,v1663706465,,,,TRUE
+2024,Prince Edward Island,Females,"Perceived mental health, fair or poor",Fair/poor mental health,21.2,15.2,28.9,,v1663706471,,,,TRUE
+2024,Prince Edward Island,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,89.7,83.1,93.9,,v1663706477,,,,TRUE
+2024,Prince Edward Island,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,20.1,14.2,27.6,,v1663706483,,,,TRUE
+2024,Prince Edward Island,Males,"Feels alone, often",Often feels alone,,,,x,v1663706357,,,,FALSE
+2024,Prince Edward Island,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,70.2,60.1,78.6,,v1663706333,,,,TRUE
+2024,Prince Edward Island,Males,"Perceived mental health, fair or poor",Fair/poor mental health,,,,x,v1663706339,,,,FALSE
+2024,Prince Edward Island,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,94.3,87.6,97.4,,v1663706345,,,,TRUE
+2024,Prince Edward Island,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,,,,x,v1663706351,,,,FALSE
+2024,Quebec,Both sexes,"Feels alone, often",Often feels alone,10.6,8.4,13.4,,v1663707413,,,,TRUE
+2024,Quebec,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,67.1,63.1,70.9,,v1663707389,,,,TRUE
+2024,Quebec,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,11,8.7,13.9,,v1663707395,,,,TRUE
+2024,Quebec,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,89.7,87,92,,v1663707401,,,,TRUE
+2024,Quebec,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,18.2,15.2,21.6,,v1663707407,,,,TRUE
+2024,Quebec,Females,"Feels alone, often",Often feels alone,16.1,12.3,20.8,,v1663707677,,,,TRUE
+2024,Quebec,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,55.4,49.7,61.1,,v1663707653,,,,TRUE
+2024,Quebec,Females,"Perceived mental health, fair or poor",Fair/poor mental health,16.5,12.6,21.3,,v1663707659,,,,TRUE
+2024,Quebec,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,86,81.5,89.6,,v1663707665,,,,TRUE
+2024,Quebec,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,24.9,20.4,30.1,,v1663707671,,,,TRUE
+2024,Quebec,Males,"Feels alone, often",Often feels alone,5.3,3.2,8.6,,v1663707545,,,,TRUE
+2024,Quebec,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,78.7,73.3,83.3,,v1663707521,,,,TRUE
+2024,Quebec,Males,"Perceived mental health, fair or poor",Fair/poor mental health,5.6,3.4,9,,v1663707527,,,,TRUE
+2024,Quebec,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,93.4,89.6,95.8,,v1663707533,,,,TRUE
+2024,Quebec,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,11.6,8.1,16.3,,v1663707539,,,,TRUE
+2024,Saskatchewan,Both sexes,"Feels alone, often",Often feels alone,9.3,6.4,13.3,,v1663708601,,,,TRUE
+2024,Saskatchewan,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,52.7,47,58.4,,v1663708577,,,,TRUE
+2024,Saskatchewan,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,18.6,14.5,23.5,,v1663708583,,,,TRUE
+2024,Saskatchewan,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,90.4,86.5,93.3,,v1663708589,,,,TRUE
+2024,Saskatchewan,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,18.2,14.1,23,,v1663708595,,,,TRUE
+2024,Saskatchewan,Females,"Feels alone, often",Often feels alone,13.6,8.9,20.2,,v1663708865,,,,TRUE
+2024,Saskatchewan,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,38.9,31.3,47.1,,v1663708841,,,,TRUE
+2024,Saskatchewan,Females,"Perceived mental health, fair or poor",Fair/poor mental health,24.9,18.6,32.6,,v1663708847,,,,TRUE
+2024,Saskatchewan,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,86.1,79.6,90.8,,v1663708853,,,,TRUE
+2024,Saskatchewan,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,26.9,20.4,34.6,,v1663708859,,,,TRUE
+2024,Saskatchewan,Males,"Feels alone, often",Often feels alone,,,,x,v1663708733,,,,FALSE
+2024,Saskatchewan,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,65.5,56.9,73.1,,v1663708709,,,,TRUE
+2024,Saskatchewan,Males,"Perceived mental health, fair or poor",Fair/poor mental health,12.7,8.1,19.4,,v1663708715,,,,TRUE
+2024,Saskatchewan,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,94.3,89,97.1,,v1663708721,,,,TRUE
+2024,Saskatchewan,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,10,6.1,16,,v1663708727,,,,TRUE
+2025,Alberta,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,63.1,59,67.1,,v1663708973,0,,Not statistically significant,TRUE
+2025,Alberta,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,15.7,12.9,19,,v1663708979,0,,Not statistically significant,TRUE
+2025,Alberta,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,89.2,86.3,91.6,,v1663708985,0,,Not statistically significant,TRUE
+2025,Alberta,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,15.7,12.9,19,,v1663708991,0,,Not statistically significant,TRUE
+2025,Alberta,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,52.9,46.9,58.8,,v1663709237,0,,Not statistically significant,TRUE
+2025,Alberta,Females,"Perceived mental health, fair or poor",Fair/poor mental health,20.5,16.1,25.6,,v1663709243,0,,Not statistically significant,TRUE
+2025,Alberta,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,86.6,82.1,90,,v1663709249,0,,Not statistically significant,TRUE
+2025,Alberta,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,20.5,16.2,25.7,,v1663709255,0,,Not statistically significant,TRUE
+2025,Alberta,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,73.1,67.5,78.1,,v1663709105,0,,Not statistically significant,TRUE
+2025,Alberta,Males,"Perceived mental health, fair or poor",Fair/poor mental health,11.1,7.8,15.5,,v1663709111,0,,Not statistically significant,TRUE
+2025,Alberta,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,91.7,87.7,94.5,,v1663709117,0,,Not statistically significant,TRUE
+2025,Alberta,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,11,7.8,15.3,,v1663709123,0,,Not statistically significant,TRUE
+2025,British Columbia,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,53.7,49.5,57.8,,v1663709369,0,,Not statistically significant,TRUE
+2025,British Columbia,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,17.1,14.1,20.7,,v1663709375,0,,Not statistically significant,TRUE
+2025,British Columbia,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,84.4,81,87.3,,v1663709381,0,,Not statistically significant,TRUE
+2025,British Columbia,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,19.1,16,22.5,,v1663709387,0,,Not statistically significant,TRUE
+2025,British Columbia,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,43.1,37.2,49.2,,v1663709633,0,,Not statistically significant,TRUE
+2025,British Columbia,Females,"Perceived mental health, fair or poor",Fair/poor mental health,23.9,19.1,29.5,,v1663709639,0,,Not statistically significant,TRUE
+2025,British Columbia,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,82.1,76.9,86.3,,v1663709645,0,,Not statistically significant,TRUE
+2025,British Columbia,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,26,21.1,31.6,,v1663709651,0,,Not statistically significant,TRUE
+2025,British Columbia,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,64.5,58.5,70.1,,v1663709501,0,,Not statistically significant,TRUE
+2025,British Columbia,Males,"Perceived mental health, fair or poor",Fair/poor mental health,10.2,7,14.7,,v1663709507,-1,,Significantly lower,TRUE
+2025,British Columbia,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,86.7,82,90.3,,v1663709513,0,,Not statistically significant,TRUE
+2025,British Columbia,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,12,8.6,16.3,,v1663709519,0,,Not statistically significant,TRUE
+2025,Canada (excluding territories),Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,62.7,61.3,64,,v1663705409,0,,Not statistically significant,TRUE
+2025,Canada (excluding territories),Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,12.7,11.8,13.7,,v1663705415,-1,,Significantly lower,TRUE
+2025,Canada (excluding territories),Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,90,89.1,90.9,,v1663705421,0,,Not statistically significant,TRUE
+2025,Canada (excluding territories),Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,17.1,16,18.2,,v1663705427,0,,Not statistically significant,TRUE
+2025,Canada (excluding territories),Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,53.4,51.3,55.6,,v1663705673,0,,Not statistically significant,TRUE
+2025,Canada (excluding territories),Females,"Perceived mental health, fair or poor",Fair/poor mental health,17.4,15.8,19.1,,v1663705679,0,,Not statistically significant,TRUE
+2025,Canada (excluding territories),Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,87.4,86,88.8,,v1663705685,0,,Not statistically significant,TRUE
+2025,Canada (excluding territories),Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,23.4,21.7,25.2,,v1663705691,0,,Not statistically significant,TRUE
+2025,Canada (excluding territories),Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,71.7,69.8,73.5,,v1663705541,0,,Not statistically significant,TRUE
+2025,Canada (excluding territories),Males,"Perceived mental health, fair or poor",Fair/poor mental health,8.1,7,9.4,,v1663705547,0,,Not statistically significant,TRUE
+2025,Canada (excluding territories),Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,92.5,91.3,93.6,,v1663705553,0,,Not statistically significant,TRUE
+2025,Canada (excluding territories),Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,10.9,9.7,12.3,,v1663705559,-1,,Significantly lower,TRUE
+2025,Manitoba,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,67.5,62.4,72.2,,v1663708181,0,,Not statistically significant,TRUE
+2025,Manitoba,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,9.7,7,13.3,,v1663708187,0,,Not statistically significant,TRUE
+2025,Manitoba,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,93.3,90.1,95.5,,v1663708193,0,,Not statistically significant,TRUE
+2025,Manitoba,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,13.1,10,17,,v1663708199,-1,,Significantly lower,TRUE
+2025,Manitoba,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,61.4,53.9,68.4,,v1663708445,0,,Not statistically significant,TRUE
+2025,Manitoba,Females,"Perceived mental health, fair or poor",Fair/poor mental health,14.9,10.3,21.1,,v1663708451,0,,Not statistically significant,TRUE
+2025,Manitoba,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,90.4,84.9,94.1,,v1663708457,0,,Not statistically significant,TRUE
+2025,Manitoba,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,19.6,14.4,26.2,,v1663708463,0,,Not statistically significant,TRUE
+2025,Manitoba,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,73.2,66.3,79.2,,v1663708313,0,,Not statistically significant,TRUE
+2025,Manitoba,Males,"Perceived mental health, fair or poor",Fair/poor mental health,,,,x,v1663708319,,x,,FALSE
+2025,Manitoba,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,95.9,91.9,98,,v1663708325,0,,Not statistically significant,TRUE
+2025,Manitoba,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,6.9,4,11.8,,v1663708331,-1,,Significantly lower,TRUE
+2025,New Brunswick,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,64,58.4,69.4,,v1663706993,0,,Not statistically significant,TRUE
+2025,New Brunswick,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,11.9,8.7,16.2,,v1663706999,0,,Not statistically significant,TRUE
+2025,New Brunswick,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,91.3,87.5,94,,v1663707005,0,,Not statistically significant,TRUE
+2025,New Brunswick,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,14.1,10.6,18.6,,v1663707011,0,,Not statistically significant,TRUE
+2025,New Brunswick,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,52.1,43.7,60.4,,v1663707257,0,,Not statistically significant,TRUE
+2025,New Brunswick,Females,"Perceived mental health, fair or poor",Fair/poor mental health,19.6,13.7,27.2,,v1663707263,0,,Not statistically significant,TRUE
+2025,New Brunswick,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,88.6,82.3,92.9,,v1663707269,1,,Significantly higher,TRUE
+2025,New Brunswick,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,24,17.8,31.5,,v1663707275,0,,Not statistically significant,TRUE
+2025,New Brunswick,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,75.8,68,82.2,,v1663707125,0,,Not statistically significant,TRUE
+2025,New Brunswick,Males,"Perceived mental health, fair or poor",Fair/poor mental health,,,,x,v1663707131,,x,,FALSE
+2025,New Brunswick,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,93.9,88.8,96.7,,v1663707137,0,,Not statistically significant,TRUE
+2025,New Brunswick,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,,,,x,v1663707143,,x,,FALSE
+2025,Newfoundland and Labrador,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,59.7,54.1,65,,v1663705805,0,,Not statistically significant,TRUE
+2025,Newfoundland and Labrador,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,13.9,10.5,18.2,,v1663705811,0,,Not statistically significant,TRUE
+2025,Newfoundland and Labrador,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,93.5,90.2,95.8,,v1663705817,1,,Significantly higher,TRUE
+2025,Newfoundland and Labrador,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,10.8,7.8,14.8,,v1663705823,-1,,Significantly lower,TRUE
+2025,Newfoundland and Labrador,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,48.8,40.9,56.6,,v1663706069,0,,Not statistically significant,TRUE
+2025,Newfoundland and Labrador,Females,"Perceived mental health, fair or poor",Fair/poor mental health,20.4,14.7,27.5,,v1663706075,0,,Not statistically significant,TRUE
+2025,Newfoundland and Labrador,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,90.2,84.4,94,,v1663706081,0,,Not statistically significant,TRUE
+2025,Newfoundland and Labrador,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,17.3,12.1,24,,v1663706087,0,,Not statistically significant,TRUE
+2025,Newfoundland and Labrador,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,70.4,62.8,76.9,,v1663705937,0,,Not statistically significant,TRUE
+2025,Newfoundland and Labrador,Males,"Perceived mental health, fair or poor",Fair/poor mental health,7.7,4.4,12.9,,v1663705943,,x,,TRUE
+2025,Newfoundland and Labrador,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,96.8,92.8,98.6,,v1663705949,0,,Not statistically significant,TRUE
+2025,Newfoundland and Labrador,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,,,,x,v1663705955,,x,,FALSE
+2025,Nova Scotia,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,57.3,51.8,62.5,,v1663706597,0,,Not statistically significant,TRUE
+2025,Nova Scotia,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,14.6,11.3,18.7,,v1663706603,0,,Not statistically significant,TRUE
+2025,Nova Scotia,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,90.4,86.8,93.1,,v1663706609,0,,Not statistically significant,TRUE
+2025,Nova Scotia,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,17.1,13.5,21.5,,v1663706615,0,,Not statistically significant,TRUE
+2025,Nova Scotia,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,44,36.8,51.3,,v1663706861,0,,Not statistically significant,TRUE
+2025,Nova Scotia,Females,"Perceived mental health, fair or poor",Fair/poor mental health,20.6,15.3,27,,v1663706867,0,,Not statistically significant,TRUE
+2025,Nova Scotia,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,86,80.1,90.4,,v1663706873,0,,Not statistically significant,TRUE
+2025,Nova Scotia,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,25.3,19.3,32.5,,v1663706879,0,,Not statistically significant,TRUE
+2025,Nova Scotia,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,70.8,62.9,77.6,,v1663706729,0,,Not statistically significant,TRUE
+2025,Nova Scotia,Males,"Perceived mental health, fair or poor",Fair/poor mental health,8.5,5,14,,v1663706735,0,,Not statistically significant,TRUE
+2025,Nova Scotia,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,94.8,90.2,97.2,,v1663706741,0,,Not statistically significant,TRUE
+2025,Nova Scotia,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,8.8,5.3,14.2,,v1663706747,0,,Not statistically significant,TRUE
+2025,Ontario,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,62.1,59.5,64.6,,v1663707785,0,,Not statistically significant,TRUE
+2025,Ontario,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,11.9,10.3,13.7,,v1663707791,0,,Not statistically significant,TRUE
+2025,Ontario,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,90.1,88.4,91.6,,v1663707797,0,,Not statistically significant,TRUE
+2025,Ontario,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,17.3,15.4,19.4,,v1663707803,0,,Not statistically significant,TRUE
+2025,Ontario,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,52.9,49.1,56.7,,v1663708049,0,,Not statistically significant,TRUE
+2025,Ontario,Females,"Perceived mental health, fair or poor",Fair/poor mental health,15.4,12.8,18.5,,v1663708055,0,,Not statistically significant,TRUE
+2025,Ontario,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,88,85.2,90.3,,v1663708061,0,,Not statistically significant,TRUE
+2025,Ontario,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,23.2,20.1,26.5,,v1663708067,0,,Not statistically significant,TRUE
+2025,Ontario,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,71,67.5,74.2,,v1663707917,0,,Not statistically significant,TRUE
+2025,Ontario,Males,"Perceived mental health, fair or poor",Fair/poor mental health,8.5,6.7,10.8,,v1663707923,0,,Not statistically significant,TRUE
+2025,Ontario,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,92.2,90,94,,v1663707929,0,,Not statistically significant,TRUE
+2025,Ontario,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,11.8,9.6,14.3,,v1663707935,0,,Not statistically significant,TRUE
+2025,Prince Edward Island,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,57.1,50.8,63.2,,v1663706201,0,,Not statistically significant,TRUE
+2025,Prince Edward Island,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,17.5,13.3,22.8,,v1663706207,0,,Not statistically significant,TRUE
+2025,Prince Edward Island,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,89.7,85.1,92.9,,v1663706213,0,,Not statistically significant,TRUE
+2025,Prince Edward Island,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,19.9,15.4,25.4,,v1663706219,0,,Not statistically significant,TRUE
+2025,Prince Edward Island,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,49.2,40.6,57.8,,v1663706465,0,,Not statistically significant,TRUE
+2025,Prince Edward Island,Females,"Perceived mental health, fair or poor",Fair/poor mental health,21.1,14.9,29,,v1663706471,0,,Not statistically significant,TRUE
+2025,Prince Edward Island,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,89.7,83.1,93.9,,v1663706477,0,,Not statistically significant,TRUE
+2025,Prince Edward Island,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,24.9,18.2,33.2,,v1663706483,0,,Not statistically significant,TRUE
+2025,Prince Edward Island,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,65.3,56.2,73.3,,v1663706333,0,,Not statistically significant,TRUE
+2025,Prince Edward Island,Males,"Perceived mental health, fair or poor",Fair/poor mental health,13.9,8.7,21.4,,v1663706339,,x,,TRUE
+2025,Prince Edward Island,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,89.7,82.7,94,,v1663706345,0,,Not statistically significant,TRUE
+2025,Prince Edward Island,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,14.8,9.4,22.4,,v1663706351,,x,,TRUE
+2025,Quebec,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,67.8,64.9,70.6,,v1663707389,0,,Not statistically significant,TRUE
+2025,Quebec,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,10.1,8.3,12.3,,v1663707395,0,,Not statistically significant,TRUE
+2025,Quebec,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,92.4,90.5,93.9,,v1663707401,0,,Not statistically significant,TRUE
+2025,Quebec,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,17.8,15.6,20.3,,v1663707407,0,,Not statistically significant,TRUE
+2025,Quebec,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,60.3,55.8,64.6,,v1663707653,0,,Not statistically significant,TRUE
+2025,Quebec,Females,"Perceived mental health, fair or poor",Fair/poor mental health,14.7,11.7,18.2,,v1663707659,0,,Not statistically significant,TRUE
+2025,Quebec,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,89.3,86.2,91.8,,v1663707665,0,,Not statistically significant,TRUE
+2025,Quebec,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,25.1,21.5,29,,v1663707671,0,,Not statistically significant,TRUE
+2025,Quebec,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,75.2,71.2,78.8,,v1663707521,0,,Not statistically significant,TRUE
+2025,Quebec,Males,"Perceived mental health, fair or poor",Fair/poor mental health,5.7,3.9,8.4,,v1663707527,0,,Not statistically significant,TRUE
+2025,Quebec,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,95.3,93,96.9,,v1663707533,0,,Not statistically significant,TRUE
+2025,Quebec,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,10.8,8.3,13.8,,v1663707539,0,,Not statistically significant,TRUE
+2025,Saskatchewan,Both sexes,"Perceived mental health, excellent or very good",Excellent/very good mental health,65.8,60.3,71,,v1663708577,1,,Significantly higher,TRUE
+2025,Saskatchewan,Both sexes,"Perceived mental health, fair or poor",Fair/poor mental health,11.7,8.5,15.8,,v1663708583,-1,,Significantly lower,TRUE
+2025,Saskatchewan,Both sexes,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,91.6,87.8,94.2,,v1663708589,0,,Not statistically significant,TRUE
+2025,Saskatchewan,Both sexes,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,15.8,12.1,20.4,,v1663708595,0,,Not statistically significant,TRUE
+2025,Saskatchewan,Females,"Perceived mental health, excellent or very good",Excellent/very good mental health,57.2,49.4,64.7,,v1663708841,1,,Significantly higher,TRUE
+2025,Saskatchewan,Females,"Perceived mental health, fair or poor",Fair/poor mental health,18.1,12.9,24.9,,v1663708847,0,,Not statistically significant,TRUE
+2025,Saskatchewan,Females,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,88.4,82.4,92.5,,v1663708853,0,,Not statistically significant,TRUE
+2025,Saskatchewan,Females,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,21.5,15.8,28.7,,v1663708859,0,,Not statistically significant,TRUE
+2025,Saskatchewan,Males,"Perceived mental health, excellent or very good",Excellent/very good mental health,74.3,66.6,80.8,,v1663708709,0,,Not statistically significant,TRUE
+2025,Saskatchewan,Males,"Perceived mental health, fair or poor",Fair/poor mental health,,,,x,v1663708715,,x,,FALSE
+2025,Saskatchewan,Males,"Youths' perceived life satisfaction, satisfied or very satisfied",Satisfied/very satisfied with life,94.7,89.9,97.3,,v1663708721,0,,Not statistically significant,TRUE
+2025,Saskatchewan,Males,"Youths' perceived life stress, quite a bit stressful or extremely stressful",High life stress,10.1,6.1,16.2,,v1663708727,0,,Not statistically significant,TRUE
